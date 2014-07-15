@@ -2,3 +2,4 @@ Welcome to the game-development-course wiki! This page lists specific platforms 
 
 - [[Android Games]]
 - [[RPG Maker Games]]
+- [[Kids Games]]
