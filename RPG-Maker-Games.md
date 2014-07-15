@@ -1,3 +1,9 @@
+# Awesome Tools and Resources
+
+- [Chibi Maker](http://www.famitsu.com/freegame/tool/chibi/index1.html): Character generator for "chibi" style characters (like in RPG Maker). Site is in Japanese, but still usable without understanding the language.
+- [RPG Maker Resources](https://github.com/ashes999/rpg-maker-resources): Resources useful for RPG Maker -- art, tiles, sounds, and useful stuff; organized to match the RTP.
+- [Public Art](https://github.com/ashes999/public-game-art): Same as above, but more of a temporary dumping-ground.
+
 # Marketing
 
 - Publish your game on [RPGMaker.net](http://rpgmaker.net/games/)
