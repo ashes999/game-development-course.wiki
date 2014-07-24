@@ -6,6 +6,7 @@
 - [Face Generator](http://foxrichards.deviantart.com/art/FaceMaker-52755515): Generates 2D faces from a pre-defined set of features. Useful for character avatars.
 
 # Development
+- [Mapping in five easy steps](http://www.rpgmakervxace.net/topic/1176-mapping-in-five-easy-steps-indras-quick-and-practical-method/#entry14164): how to create strong, themed, good-looking maps.
 - [Guide to simple tileset edits](http://forums.rpgmakerweb.com/index.php?/topic/3415-guide-to-simple-tileset-edits-rearranging-clumping-and-recoloring/): how to rearrange, recolour, and clump RTP art to make it distinct and unique.
 
 # Marketing
