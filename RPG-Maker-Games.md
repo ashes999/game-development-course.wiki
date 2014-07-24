@@ -5,6 +5,9 @@
 - [Public Art](https://github.com/ashes999/public-game-art): Same as above, but more of a temporary dumping-ground.
 - [Face Generator](http://foxrichards.deviantart.com/art/FaceMaker-52755515): Generates 2D faces from a pre-defined set of features. Useful for character avatars.
 
+# Development
+- [Guide to simple tileset edits](http://forums.rpgmakerweb.com/index.php?/topic/3415-guide-to-simple-tileset-edits-rearranging-clumping-and-recoloring/): how to rearrange, recolour, and clump RTP art to make it distinct and unique.
+
 # Marketing
 
 - Publish your game on [RPGMaker.net](http://rpgmaker.net/games/)
