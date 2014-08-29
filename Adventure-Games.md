@@ -1,0 +1,2 @@
+# Readings
+- [Tips on: Adventure Games](http://blog.rpgmakerweb.com/tips-and-tricks/tips-on-adventure-games/): Stories drive the setting and the adventure in an adventure game. Exploration and thinking are key; here's how to encourage and emphasize them in your adventure games.
