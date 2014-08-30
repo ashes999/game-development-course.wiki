@@ -4,6 +4,12 @@ RPG Maker is an excellent, versatile game editor. Although primarily geared towa
 - [[Roguelike games]]
 - [[Horror games]]
 
+You can benefit from reading about those types of games too.
+
+# Excellent Readings
+
+- [Mapping in Five Easy Steps](http://www.rpgmakervxace.net/topic/1176-mapping-in-five-easy-steps-indras-quick-and-practical-method/#entry14164): A practical, iterative approach to mapping. It starts with focusing on the most important features, and refining.
+
 # Awesome Tools and Resources
 
 - [Chibi Maker](http://www.famitsu.com/freegame/tool/chibi/index1.html): Character generator for "chibi" style characters (like in RPG Maker). Site is in Japanese, but still usable without understanding the language.
