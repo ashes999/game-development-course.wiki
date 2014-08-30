@@ -1,3 +1,9 @@
+RPG Maker is an excellent, versatile game editor. Although primarily geared towards RPGs, you can make several different genres of games with it, including:
+
+- [[Adventure games]]
+- [[Roguelike games]]
+- [[Horror games]]
+
 # Awesome Tools and Resources
 
 - [Chibi Maker](http://www.famitsu.com/freegame/tool/chibi/index1.html): Character generator for "chibi" style characters (like in RPG Maker). Site is in Japanese, but still usable without understanding the language.
