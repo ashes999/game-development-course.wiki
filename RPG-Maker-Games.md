@@ -9,6 +9,7 @@ You can benefit from reading about those types of games too.
 # Excellent Readings
 
 - [Mapping in Five Easy Steps](http://www.rpgmakervxace.net/topic/1176-mapping-in-five-easy-steps-indras-quick-and-practical-method/#entry14164): A practical, iterative approach to mapping. It starts with focusing on the most important features, and refining.
+- [Mastering the Tile Editor: How to Copy and Manipulate Auto-Tiles](http://forums.rpgmakerweb.com/index.php?/topic/667-mastering-the-tile-editor-how-to-copy-and-manipulate-auto-tiles/): auto-tiles are awesome. Using shift, you can manipulate them to create even more amazing architecture.
 
 # Awesome Tools and Resources
 
