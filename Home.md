@@ -7,3 +7,4 @@ Welcome to the game-development-course wiki! This page lists specific platforms 
 ## By Genre
 - [[Adventure Games]]
 - [[Kids Games]]
+- [[RPGs]]
