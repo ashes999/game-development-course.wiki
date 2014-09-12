@@ -1,0 +1,2 @@
+# Theory
+- [Why are classes used in game design?](http://gamedev.stackexchange.com/questions/83251/why-are-character-classes-used-in-game-design): a question and answer (read at least a couple of answers) on why we use class systems in RPGs, as opposed to a classless, skill-based system.
