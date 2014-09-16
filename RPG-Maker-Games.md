@@ -1,6 +1,7 @@
 RPG Maker is an excellent, versatile game editor. Although primarily geared towards RPGs, you can make several different genres of games with it, including:
 
 - [[Adventure games]]
+- [[RPGs]]
 - [[Roguelike games]]
 - [[Horror games]]
 
